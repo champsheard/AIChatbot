@@ -6,10 +6,6 @@ const port = 3000;
 app.use(express.static('public'));
 
 
-
-app.get('/:name', (req, res) => {
-  res.send(`Hello, ${req.params.name}!`);
-});
    
 
 
